@@ -42,6 +42,9 @@ body {
   justify-content: space-between;
   padding: 18px 15px;
 }
+.nav:nth-of-type(2){
+  background: green;
+}
 
 
 .nav__list {
