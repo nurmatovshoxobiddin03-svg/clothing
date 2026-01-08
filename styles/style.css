@@ -411,3 +411,6 @@ body {
   opacity: 1;
   transform: scale(0.9);
 }
+.footer:nth-of-type(2) {
+  background: green;
+}
